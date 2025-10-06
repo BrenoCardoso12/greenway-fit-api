@@ -94,8 +94,8 @@ server:
 
 ### Documentação (Swagger/OpenAPI)
 Depois de subir a aplicação, acesse:
-- **Swagger UI**: `http://localhost:8080/swagger-ui/index.html`
-- **OpenAPI (JSON)**: `http://localhost:8080/v3/api-docs`
+- **Swagger UI**: `http://localhost:8081/swagger-ui/index.html`
+- **OpenAPI (JSON)**: `http://localhost:8081/v3/api-docs`
 
 > Se a UI estiver em inglês, você pode internacionalizar as descrições dos endpoints/DTOs usando `@Operation`, `@Schema` e mensagens do `messages.properties`.
 
